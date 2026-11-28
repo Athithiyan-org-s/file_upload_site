@@ -1,0 +1,17 @@
+name: Test Android Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: [self-hosted, Linux, ARM64]
+
+    steps:
+      - name: Test runner
+        run: |
+          echo "Android Debian runner is working!"
+          uname -a
+          uname -m
+          whoami
+          pwd
